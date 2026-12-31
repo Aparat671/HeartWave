@@ -34,8 +34,8 @@ public final class HeartWavePlugin extends JavaPlugin implements Listener {
     private static final double WAVE_HEIGHT = 8.0;      // высота волны в блоках
     private static final double WAVE_WIDTH = 4.0;       // полуширина волны
     private static final double WAVE_DEPTH = 5.0;       // глубина зоны волны за фронтом
-    private static final double DAMAGE_PER_HIT = 10.0;  // 5 сердец за каждый удар волны
-    private static final double FINAL_DAMAGE = 6.0;     // 3 сердца добивающего удара
+    private static final double DAMAGE_PER_HIT = 15.0;  // 5 сердец за каждый удар волны
+    private static final double FINAL_DAMAGE = 13.0;     // 3 сердца добивающего удара
     private static final int COOLDOWN_MS = 15000;
 
     private final Map<UUID, Long> cooldowns = new HashMap<>();
