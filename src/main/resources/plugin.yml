@@ -1,0 +1,11 @@
+name: HeartWave
+version: 1.0.0
+main: ru.heartwave.HeartWavePlugin
+api-version: '1.21'
+commands:
+  heartwave:
+    description: Выдать Сердце моря
+    permission: heartwave.give
+permissions:
+  heartwave.give:
+    default: op
